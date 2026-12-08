@@ -1,0 +1,14 @@
+@font-face{font-family:Vazirmatn;src:url(fonts/Vazirmatn-Regular.ttf);font-weight:normal}
+@font-face{font-family:Vazirmatn;src:url(fonts/Vazirmatn-Bold.ttf);font-weight:bold}
+@page{size:A4;margin:16mm 16mm 18mm 16mm}
+body{font-family:"DejaVu Sans",sans-serif;font-size:10.5pt;line-height:1.5;color:#111}
+body.rtl{font-family:Vazirmatn,"DejaVu Sans",sans-serif;direction:rtl}
+h1{text-align:center;border-bottom:2px solid #333;padding-bottom:6px}
+h2{border-bottom:1px solid #aaa;margin-top:18px}
+pre,code{font-family:"DejaVu Sans Mono",monospace;font-size:9.5pt}
+pre{background:#f4f4f4;padding:6px 10px;border-radius:4px;direction:ltr;text-align:left;white-space:pre-wrap}
+table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #888;padding:4px 8px}
+th{background:#eee}
+math{direction:ltr;unicode-bidi:isolate}
+.rtl code{direction:ltr;unicode-bidi:isolate}
