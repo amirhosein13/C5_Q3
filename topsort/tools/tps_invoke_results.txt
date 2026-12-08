@@ -1,0 +1,201 @@
+=== model.cpp
+Subtask summary
+samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+subtask1            [24/24 tests]  [Correct]             [5/5 pts]      [match with expected]             0-01
+subtask2            [12/12 tests]  [Correct]             [8/8 pts]      [match with expected]             2-01
+subtask3            [12/12 tests]  [Correct]             [12/12 pts]    [match with expected]             3-01
+subtask4            [39/39 tests]  [Correct]             [17/17 pts]    [match with expected]             0-01
+subtask5            [15/15 tests]  [Correct]             [20/20 pts]    [match with expected]             5-01
+subtask6            [93/93 tests]  [Correct]             [38/38 pts]    [match with expected]             0-01
+100/100 pts
+=== correct_merge.cpp
+Subtask summary
+samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+subtask1            [24/24 tests]  [Correct]             [5/5 pts]      [match with expected]             0-01
+subtask2            [12/12 tests]  [Correct]             [8/8 pts]      [match with expected]             2-01
+subtask3            [12/12 tests]  [Correct]             [12/12 pts]    [match with expected]             3-01
+subtask4            [39/39 tests]  [Correct]             [17/17 pts]    [match with expected]             0-01
+subtask5            [15/15 tests]  [Correct]             [20/20 pts]    [match with expected]             5-01
+subtask6            [93/93 tests]  [Correct]             [38/38 pts]    [match with expected]             0-01
+100/100 pts
+=== brute.cpp
+Subtask summary
+samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+subtask1            [24/24 tests]  [Correct]             [5/5 pts]      [match with expected]             0-01
+subtask2            [12/12 tests]  [Time Limit Exceeded] [0/8 pts]      [match with expected]             2-02
+subtask3            [12/12 tests]  [Time Limit Exceeded] [0/12 pts]     [match with expected]             3-02
+subtask4            [39/39 tests]  [Time Limit Exceeded] [0/17 pts]     [match with expected]             4-01
+subtask5            [15/15 tests]  [Time Limit Exceeded] [0/20 pts]     [match with expected]             5-02
+subtask6            [93/93 tests]  [Time Limit Exceeded] [0/38 pts]     [match with expected]             2-02
+5/100 pts
+=== naive_all.cpp
+Subtask summary
+samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+subtask1            [24/24 tests]  [Correct]             [5/5 pts]      [match with expected]             0-01
+subtask2            [12/12 tests]  [Time Limit Exceeded] [0/8 pts]      [match with expected]             2-02
+subtask3            [12/12 tests]  [Time Limit Exceeded] [0/12 pts]     [match with expected]             3-02
+subtask4            [39/39 tests]  [Correct]             [17/17 pts]    [match with expected]             0-01
+subtask5            [15/15 tests]  [Time Limit Exceeded] [0/20 pts]     [match with expected]             5-02
+subtask6            [93/93 tests]  [Time Limit Exceeded] [0/38 pts]     [match with expected]             2-02
+22/100 pts
+=== reset_each_run.cpp
+Subtask summary
+samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+subtask1            [24/24 tests]  [Correct]             [5/5 pts]      [match with expected]             0-01
+subtask2            [12/12 tests]  [Time Limit Exceeded] [0/8 pts]      [match with expected]             2-04
+subtask3            [12/12 tests]  [Time Limit Exceeded] [0/12 pts]     [match with expected]             3-06
+subtask4            [39/39 tests]  [Correct]             [17/17 pts]    [match with expected]             0-01
+subtask5            [15/15 tests]  [Time Limit Exceeded] [0/20 pts]     [match with expected]             5-03
+subtask6            [93/93 tests]  [Time Limit Exceeded] [0/38 pts]     [match with expected]             2-04
+22/100 pts
+=== index_skip.cpp
+Subtask summary
+samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+subtask1            [24/24 tests]  [Correct]             [5/5 pts]      [match with expected]             0-01
+subtask2            [12/12 tests]  [Correct]             [8/8 pts]      [match with expected]             2-01
+subtask3            [12/12 tests]  [Time Limit Exceeded] [0/12 pts]     [match with expected]             3-05
+subtask4            [39/39 tests]  [Correct]             [17/17 pts]    [match with expected]             0-01
+subtask5            [15/15 tests]  [Time Limit Exceeded] [0/20 pts]     [match with expected]             5-06
+subtask6            [93/93 tests]  [Time Limit Exceeded] [0/38 pts]     [match with expected]             3-05
+30/100 pts
+=== uniq_skip.cpp
+Subtask summary
+samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+subtask1            [24/24 tests]  [Correct]             [5/5 pts]      [match with expected]             0-01
+subtask2            [12/12 tests]  [Correct]             [8/8 pts]      [match with expected]             2-01
+subtask3            [12/12 tests]  [Correct]             [12/12 pts]    [match with expected]             3-01
+subtask4            [39/39 tests]  [Correct]             [17/17 pts]    [match with expected]             0-01
+subtask5            [15/15 tests]  [Time Limit Exceeded] [0/20 pts]     [match with expected]             5-06
+subtask6            [93/93 tests]  [Time Limit Exceeded] [0/38 pts]     [match with expected]             5-06
+42/100 pts
+=== wcc.cpp
+Subtask summary
+samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+subtask1            [24/24 tests]  [Wrong Answer]        [0/5 pts]      [match with expected]             1-05
+subtask2            [12/12 tests]  [Correct]             [8/8 pts]      [match with expected]             2-01
+subtask3            [12/12 tests]  [Correct]             [12/12 pts]    [match with expected]             3-01
+subtask4            [39/39 tests]  [Wrong Answer]        [0/17 pts]     [match with expected]             1-05
+subtask5            [15/15 tests]  [Wrong Answer]        [0/20 pts]     [match with expected]             5-02
+subtask6            [93/93 tests]  [Wrong Answer]        [0/38 pts]     [match with expected]             1-05
+20/100 pts
+=== scc.cpp
+Subtask summary
+samples             [3/3 tests]    [Wrong Answer]        [0/0 pts]      [match with expected]             0-02
+subtask1            [24/24 tests]  [Wrong Answer]        [0/5 pts]      [match with expected]             0-02
+subtask2            [12/12 tests]  [Correct]             [8/8 pts]      [match with expected]             2-01
+subtask3            [12/12 tests]  [Wrong Answer]        [0/12 pts]     [match with expected]             3-01
+subtask4            [39/39 tests]  [Wrong Answer]        [0/17 pts]     [match with expected]             0-02
+subtask5            [15/15 tests]  [Wrong Answer]        [0/20 pts]     [match with expected]             5-01
+subtask6            [93/93 tests]  [Wrong Answer]        [0/38 pts]     [match with expected]             0-02
+8/100 pts
+=== dag_dom.cpp
+Subtask summary
+samples             [3/3 tests]    [Wrong Answer]        [0/0 pts]      [match with expected]             0-02
+subtask1            [24/24 tests]  [Wrong Answer]        [0/5 pts]      [match with expected]             0-02
+subtask2            [12/12 tests]  [Wrong Answer]        [0/8 pts]      [match with expected]             2-01
+subtask3            [12/12 tests]  [Wrong Answer]        [0/12 pts]     [match with expected]             3-01
+subtask4            [39/39 tests]  [Wrong Answer]        [0/17 pts]     [match with expected]             0-02
+subtask5            [15/15 tests]  [Correct]             [20/20 pts]    [match with expected]             5-01
+subtask6            [93/93 tests]  [Wrong Answer]        [0/38 pts]     [match with expected]             0-02
+20/100 pts
+=== random_starts.cpp
+Subtask summary
+samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+subtask1            [24/24 tests]  [Correct]             [5/5 pts]      [match with expected]             0-01
+subtask2            [12/12 tests]  [Wrong Answer]        [0/8 pts]      [match with expected]             2-03
+subtask3            [12/12 tests]  [Wrong Answer]        [0/12 pts]     [match with expected]             3-02
+subtask4            [39/39 tests]  [Wrong Answer]        [0/17 pts]     [match with expected]             4-01
+subtask5            [15/15 tests]  [Wrong Answer]        [0/20 pts]     [match with expected]             5-02
+subtask6            [93/93 tests]  [Wrong Answer]        [0/38 pts]     [match with expected]             2-03
+5/100 pts
+=== greedy_maxout.cpp
+Subtask summary
+samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+subtask1            [24/24 tests]  [Wrong Answer]        [0/5 pts]      [match with expected]             1-07
+subtask2            [12/12 tests]  [Wrong Answer]        [0/8 pts]      [match with expected]             2-03
+subtask3            [12/12 tests]  [Wrong Answer]        [0/12 pts]     [match with expected]             3-02
+subtask4            [39/39 tests]  [Wrong Answer]        [0/17 pts]     [match with expected]             1-07
+subtask5            [15/15 tests]  [Wrong Answer]        [0/20 pts]     [match with expected]             5-02
+subtask6            [93/93 tests]  [Wrong Answer]        [0/38 pts]     [match with expected]             1-07
+0/100 pts
+=== r0_plus_one.cpp
+Subtask summary
+samples             [3/3 tests]    [Wrong Answer]        [0/0 pts]      [match with expected]             0-02
+subtask1            [24/24 tests]  [Wrong Answer]        [0/5 pts]      [match with expected]             0-02
+subtask2            [12/12 tests]  [Wrong Answer]        [0/8 pts]      [match with expected]             2-01
+subtask3            [12/12 tests]  [Wrong Answer]        [0/12 pts]     [match with expected]             3-01
+subtask4            [39/39 tests]  [Wrong Answer]        [0/17 pts]     [match with expected]             0-02
+subtask5            [15/15 tests]  [Wrong Answer]        [0/20 pts]     [match with expected]             5-01
+subtask6            [93/93 tests]  [Wrong Answer]        [0/38 pts]     [match with expected]             0-02
+0/100 pts
+=== noloop.cpp
+Subtask summary
+samples             [3/3 tests]    [Wrong Answer]        [0/0 pts]      [match with expected]             0-03
+subtask1            [24/24 tests]  [Wrong Answer]        [0/5 pts]      [match with expected]             0-03
+subtask2            [12/12 tests]  [Wrong Answer]        [0/8 pts]      [match with expected]             2-03
+subtask3            [12/12 tests]  [Wrong Answer]        [0/12 pts]     [match with expected]             3-03
+subtask4            [39/39 tests]  [Wrong Answer]        [0/17 pts]     [match with expected]             0-03
+subtask5            [15/15 tests]  [Wrong Answer]        [0/20 pts]     [match with expected]             5-02
+subtask6            [93/93 tests]  [Wrong Answer]        [0/38 pts]     [match with expected]             0-03
+0/100 pts
+=== no_r0.cpp
+Subtask summary
+samples             [3/3 tests]    [Wrong Answer]        [0/0 pts]      [match with expected]             0-01
+subtask1            [24/24 tests]  [Wrong Answer]        [0/5 pts]      [match with expected]             0-01
+subtask2            [12/12 tests]  [Wrong Answer]        [0/8 pts]      [match with expected]             2-01
+subtask3            [12/12 tests]  [Wrong Answer]        [0/12 pts]     [match with expected]             3-01
+subtask4            [39/39 tests]  [Wrong Answer]        [0/17 pts]     [match with expected]             0-01
+subtask5            [15/15 tests]  [Wrong Answer]        [0/20 pts]     [match with expected]             5-01
+subtask6            [93/93 tests]  [Wrong Answer]        [0/38 pts]     [match with expected]             0-01
+0/100 pts
+=== r0_offbyone.cpp
+Subtask summary
+samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+subtask1            [24/24 tests]  [Wrong Answer]        [0/5 pts]      [match with expected]             1-01
+subtask2            [12/12 tests]  [Wrong Answer]        [0/8 pts]      [match with expected]             2-01
+subtask3            [12/12 tests]  [Wrong Answer]        [0/12 pts]     [match with expected]             3-04
+subtask4            [39/39 tests]  [Wrong Answer]        [0/17 pts]     [match with expected]             1-01
+subtask5            [15/15 tests]  [Wrong Answer]        [0/20 pts]     [match with expected]             5-04
+subtask6            [93/93 tests]  [Wrong Answer]        [0/38 pts]     [match with expected]             1-01
+0/100 pts
+=== multi_bug.cpp
+Subtask summary
+samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+subtask1            [24/24 tests]  [Wrong Answer]        [0/5 pts]      [match with expected]             1-11
+subtask2            [12/12 tests]  [Correct]             [8/8 pts]      [match with expected]             2-01
+subtask3            [12/12 tests]  [Correct]             [12/12 pts]    [match with expected]             3-01
+subtask4            [39/39 tests]  [Wrong Answer]        [0/17 pts]     [match with expected]             1-11
+subtask5            [15/15 tests]  [Wrong Answer]        [0/20 pts]     [match with expected]             5-02
+subtask6            [93/93 tests]  [Wrong Answer]        [0/38 pts]     [match with expected]             1-11
+20/100 pts
+=== uniq_tree.cpp
+Subtask summary
+samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+subtask1            [24/24 tests]  [Wrong Answer]        [0/5 pts]      [match with expected]             1-14
+subtask2            [12/12 tests]  [Correct]             [8/8 pts]      [match with expected]             2-01
+subtask3            [12/12 tests]  [Correct]             [12/12 pts]    [match with expected]             3-01
+subtask4            [39/39 tests]  [Wrong Answer]        [0/17 pts]     [match with expected]             1-14
+subtask5            [15/15 tests]  [Wrong Answer]        [0/20 pts]     [match with expected]             5-01
+subtask6            [93/93 tests]  [Wrong Answer]        [0/38 pts]     [match with expected]             1-14
+20/100 pts
+=== scc_source.cpp
+Subtask summary
+samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+subtask1            [24/24 tests]  [Wrong Answer]        [0/5 pts]      [match with expected]             1-13
+subtask2            [12/12 tests]  [Correct]             [8/8 pts]      [match with expected]             2-01
+subtask3            [12/12 tests]  [Correct]             [12/12 pts]    [match with expected]             3-01
+subtask4            [39/39 tests]  [Wrong Answer]        [0/17 pts]     [match with expected]             1-13
+subtask5            [15/15 tests]  [Wrong Answer]        [0/20 pts]     [match with expected]             5-02
+subtask6            [93/93 tests]  [Wrong Answer]        [0/38 pts]     [match with expected]             1-13
+20/100 pts
+=== correct_random.cpp
+Subtask summary
+samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+subtask1            [24/24 tests]  [Correct]             [5/5 pts]      [match with expected]             0-01
+subtask2            [12/12 tests]  [Correct]             [8/8 pts]      [match with expected]             2-01
+subtask3            [12/12 tests]  [Correct]             [12/12 pts]    [match with expected]             3-01
+subtask4            [39/39 tests]  [Correct]             [17/17 pts]    [match with expected]             0-01
+subtask5            [15/15 tests]  [Correct]             [20/20 pts]    [match with expected]             5-01
+subtask6            [93/93 tests]  [Correct]             [38/38 pts]    [match with expected]             0-01
+100/100 pts
+ALLDONE
