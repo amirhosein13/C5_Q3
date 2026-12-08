@@ -15,15 +15,25 @@ tests = sorted({t for v in mp.values() for t in v})
 with zipfile.ZipFile(f"{O}/tests.zip", "w", zipfile.ZIP_DEFLATED) as z:
     for t in tests:
         z.write(f"{T}/tests/{t}.in", cname(t) + ".in"); z.write(f"{T}/tests/{t}.out", cname(t) + ".out")
-# the same tests split into 3 smaller zips (in case the server limits upload size)
+# the same tests split into several small zips (each <= LIMIT bytes), tests in name order, .in/.out kept together
+LIMIT = 6_000_000
 os.makedirs(f"{O}/tests_parts")
-parts = [[], [], []]; sz = [0, 0, 0]
-for t in sorted(tests, key=lambda t: -os.path.getsize(f"{T}/tests/{t}.in")):
-    k = sz.index(min(sz)); parts[k].append(t); sz[k] += os.path.getsize(f"{T}/tests/{t}.in")
-for k, P in enumerate(parts):
-    with zipfile.ZipFile(f"{O}/tests_parts/tests_part{k+1}.zip", "w", zipfile.ZIP_DEFLATED) as z:
-        for t in sorted(P):
+def mkpart(k, P):
+    fn = f"{O}/tests_parts/tests_part{k:02d}.zip"
+    with zipfile.ZipFile(fn, "w", zipfile.ZIP_DEFLATED) as z:
+        for t in P:
             z.write(f"{T}/tests/{t}.in", cname(t) + ".in"); z.write(f"{T}/tests/{t}.out", cname(t) + ".out")
+    return os.path.getsize(fn)
+parts, cur = [], []
+for t in sorted(tests, key=cname):
+    if cur and mkpart(99, cur + [t]) > LIMIT: parts.append(cur); cur = []
+    cur.append(t)
+if cur: parts.append(cur)
+os.remove(f"{O}/tests_parts/tests_part99.zip")
+for k, P in enumerate(parts, 1):
+    sz = mkpart(k, P); assert sz <= LIMIT, (k, sz)
+    print("tests_part%02d.zip  %5.2f MB  %d tests  %s .. %s" % (k, sz / 1e6, len(P), cname(P[0]), cname(P[-1])))
+NPARTS = len(parts)
 # GroupMin parameters: one group per subtask, regex over the prefix (subtask where a test is defined)
 groups = []
 for s in sorted(subs, key=lambda x: subs[x]["index"]):
@@ -77,7 +87,8 @@ Testcases
     Input template                 : *.in
     Output template                : *.out
   Expected number of testcases     : {len(tests)}
-  (if the upload is too large: upload tests_parts/tests_part1.zip, part2, part3 one after another, same templates)
+  (if the upload is too large: upload tests_parts/tests_part01.zip ... tests_part{NPARTS:02d}.zip one after another,
+   each <= 6 MB, same templates; together they are exactly the same {len(tests)} tests)
   Make all testcases public        : yes (recommended; then contestants see per-subtask feedback)
 """)
 print("cms_upload built:", len(tests), "tests;", st)

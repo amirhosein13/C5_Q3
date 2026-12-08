@@ -30,5 +30,6 @@ Testcases
     Input template                 : *.in
     Output template                : *.out
   Expected number of testcases     : 93
-  (if the upload is too large: upload tests_parts/tests_part1.zip, part2, part3 one after another, same templates)
+  (if the upload is too large: upload tests_parts/tests_part01.zip ... tests_part14.zip one after another,
+   each <= 6 MB, same templates; together they are exactly the same 93 tests)
   Make all testcases public        : yes (recommended; then contestants see per-subtask feedback)
