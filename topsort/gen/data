@@ -1,0 +1,113 @@
+@subtask samples
+copy ../public/examples/01.in
+copy ../public/examples/02.in
+copy ../public/examples/03.in
+
+@subtask subtask1
+@include samples
+manual offbyone.in
+manual small2.in
+manual min0.in
+manual min2cyc.in
+manual minloops.in
+manual multi8.in
+manual greedy.in
+gen rand n=8 m=6 seed=1
+gen rand n=8 m=10 loop=10 seed=2
+gen rand n=8 m=14 multi=30 seed=3
+gen rand n=7 m=20 loop=5 multi=20 seed=4
+gen dom n=8 src=2 roots=1 k=2 w=2 seed=5
+gen dom n=8 src=1 roots=2 k=3 w=3 back=2 multi=30 seed=6
+gen dom n=8 src=0 roots=1 cyc=1 k=2 w=2 seed=7
+gen dom n=8 src=3 roots=1 k=3 w=2 srclast=1 seed=8
+gen func n=8 cycles=2 clen=3 seed=9
+gen inforest n=8 big=3 cycles=1 srcs=1 seed=10
+gen diamond n=8 seed=11
+gen rand n=8 m=3000 loop=1 multi=50 seed=12
+gen dom n=8 src=1 roots=1 k=2 w=2 loopp=30 seed=19
+gen dom n=8 src=0 roots=1 k=3 w=3 loopp=25 seed=20
+
+@subtask subtask2
+gen func n=10 cycles=2 clen=3 seed=1
+gen func n=300000 big=150000 cycles=10 clen=1000 seed=2
+gen func n=300000 big=1000 cycles=2000 clen=50 loops=1000 none=20 seed=3
+gen func n=300000 big=0 cycles=50000 clen=3 none=10 deep=1 seed=4
+gen func n=300000 big=300000 seed=5
+gen func n=300000 big=5 cycles=0 loops=0 none=50 srclast=1 seed=6
+gen func n=200000 big=0 cycles=10 clen=20000 loops=100000 none=0 seed=7
+gen cycloops n=300000 big=200 seed=8
+gen cycloops n=300000 big=1 seed=9
+gen func n=1000 big=10 cycles=30 clen=30 none=30 srclast=1 seed=10
+gen func n=300000 big=2 cycles=3 clen=2 none=1 deep=1 perm=id seed=11
+gen func n=300000 big=0 cycles=0 loops=0 none=100 seed=12
+
+@subtask subtask3
+gen inforest n=10 big=3 cycles=1 srcs=2 seed=1
+gen inforest n=300000 big=1000 cycles=100 clen=100 srcs=100 seed=2
+gen inforest n=300000 big=0 cycles=1000 clen=5 loops=1000 srcs=1000 deep=3 seed=3
+gen inforest n=300000 big=100000 cycles=0 srcs=50 deep=2 srclast=1 seed=4
+gen path n=300000 perm=rev seed=5
+gen path n=300000 noise=100000 perm=rev seed=6
+gen star n=300000 k=150000 seed=7
+gen cycloops n=300000 big=300 seed=8
+gen cycloops n=300000 big=1 seed=9
+gen inforest n=300000 big=2 cycles=5 clen=3 srcs=200000 seed=10
+gen inforest n=300000 big=0 cycles=3 clen=50 loops=0 srcs=0 deep=1 seed=11
+gen inforest n=2000 big=10 cycles=30 clen=10 srcs=30 srclast=1 seed=12
+
+@subtask subtask4
+@include subtask1
+gen rand n=3000 m=3000 seed=1
+gen rand n=3000 m=2500 loop=5 multi=20 seed=2
+gen rand n=2000 m=3000 loop=1 seed=3
+gen dom n=1200 src=100 roots=3 k=3 w=4 seed=4
+gen dom n=1500 src=0 roots=5 k=2 w=3 back=20 cyc=1 multi=20 seed=5
+gen dom n=1400 src=200 roots=10 k=3 w=10 far=30 extra=30 srclast=1 seed=6
+gen diamond n=2000 perm=rev seed=7
+gen diamond n=2000 cyc=1 perm=rand seed=8
+gen star n=3000 k=1500 seed=9
+gen cycloops n=3000 big=50 seed=10
+gen path n=3000 noise=500 perm=rev seed=11
+gen func n=3000 big=100 cycles=100 clen=10 none=10 srclast=1 seed=12
+gen inforest n=3000 big=40 cycles=20 clen=10 srcs=20 seed=13
+gen dom n=2400 src=0 roots=1 k=1 w=1 back=3 seed=14
+gen dom n=1600 src=100 roots=2 k=2 w=4 loopp=8 seed=15
+
+@subtask subtask5
+gen dom n=10 src=2 roots=1 k=2 w=2 seed=1
+gen dom n=120000 src=12000 roots=3 k=3 w=5 seed=2
+gen dom n=120000 src=0 roots=50 k=3 w=50 far=20 multi=10 seed=3
+gen dom n=150000 src=30000 roots=1 k=2 w=2 far=0 srclast=1 seed=4
+gen dom n=240000 src=1000 roots=100 k=1 w=100 far=50 seed=5
+gen diamond n=199000 perm=rev seed=6
+gen diamond n=199000 perm=rand seed=7
+gen path n=300000 perm=rev seed=8
+gen star n=300000 k=100000 seed=9
+gen cycloops n=300000 big=1 seed=10
+gen dom n=100000 src=50000 roots=20 k=3 w=3 far=5 multi=30 srclast=1 seed=11
+gen dom n=150000 src=0 roots=1 k=2 w=3 far=1 perm=rev seed=12
+gen dom n=3000 src=200 roots=5 k=3 w=4 seed=13
+gen dom n=120000 src=5000 roots=5 k=3 w=6 loopp=5 seed=14
+gen dom n=150000 src=0 roots=2 k=2 w=3 far=3 loopp=1 seed=15
+
+@subtask subtask6
+@include subtask1
+@include subtask2
+@include subtask3
+@include subtask4
+@include subtask5
+gen rand n=300000 m=300000 seed=1
+gen rand n=150000 m=300000 loop=1 multi=5 seed=2
+gen rand n=300000 m=250000 loop=10 seed=3
+gen dom n=120000 src=10000 roots=3 k=3 w=5 back=50 cyc=1 seed=4
+gen dom n=140000 src=0 roots=10 k=2 w=10 far=20 back=1000 extra=1000 multi=10 seed=5
+gen dom n=240000 src=20000 roots=2 k=1 w=1 back=5 cyc=1 srclast=1 seed=6
+gen rand n=8 m=300000 loop=1 multi=50 seed=14
+gen diamond n=199000 cyc=1 perm=rev seed=7
+gen diamond n=199000 cyc=1 perm=rand seed=8
+gen dom n=150000 src=0 roots=1 k=2 w=3 far=1 cyc=1 back=2 perm=rev seed=9
+gen dom n=120000 src=60000 roots=40 k=3 w=3 far=5 multi=30 back=200 seed=10
+gen dom n=150000 src=0 roots=3000 k=2 w=2000 far=50 back=100 seed=11
+gen rand n=300000 m=0 seed=12
+gen rand n=2 m=300000 loop=50 seed=13
+gen dom n=120000 src=3000 roots=3 k=3 w=6 loopp=3 back=30 cyc=1 seed=15

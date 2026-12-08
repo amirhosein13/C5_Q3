@@ -150,4 +150,4 @@ cmake-build-debug/
 __pycache__/
 *.py[cod]
 *$py.class
-!/topsort/cms_upload/*.zip
+!/cms_upload/**

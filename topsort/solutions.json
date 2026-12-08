@@ -1,0 +1,125 @@
+{
+    "model.cpp": {
+        "verdict": "model_solution"
+    },
+    "correct_merge.cpp": {
+        "verdict": "correct"
+    },
+    "brute.cpp": {
+        "verdict": "time_limit",
+        "except": {
+            "samples": "correct",
+            "subtask1": "correct"
+        }
+    },
+    "naive_all.cpp": {
+        "verdict": "time_limit",
+        "except": {
+            "samples": "correct",
+            "subtask1": "correct",
+            "subtask4": "correct"
+        }
+    },
+    "reset_each_run.cpp": {
+        "verdict": "time_limit",
+        "except": {
+            "samples": "correct",
+            "subtask1": "correct",
+            "subtask4": "correct"
+        }
+    },
+    "index_skip.cpp": {
+        "verdict": "time_limit",
+        "except": {
+            "samples": "correct",
+            "subtask1": "correct",
+            "subtask2": "correct",
+            "subtask4": "correct"
+        }
+    },
+    "uniq_skip.cpp": {
+        "verdict": "time_limit",
+        "except": {
+            "samples": "correct",
+            "subtask1": "correct",
+            "subtask2": "correct",
+            "subtask3": "correct",
+            "subtask4": "correct"
+        }
+    },
+    "wcc.cpp": {
+        "verdict": "incorrect",
+        "except": {
+            "samples": "correct",
+            "subtask2": "correct",
+            "subtask3": "correct"
+        }
+    },
+    "scc.cpp": {
+        "verdict": "incorrect",
+        "except": {
+            "subtask2": "correct"
+        }
+    },
+    "dag_dom.cpp": {
+        "verdict": "incorrect",
+        "except": {
+            "subtask5": "correct"
+        }
+    },
+    "random_starts.cpp": {
+        "verdict": "incorrect",
+        "except": {
+            "samples": "correct",
+            "subtask1": "correct"
+        }
+    },
+    "greedy_maxout.cpp": {
+        "verdict": "incorrect",
+        "except": {
+            "samples": "correct"
+        }
+    },
+    "r0_plus_one.cpp": {
+        "verdict": "incorrect"
+    },
+    "noloop.cpp": {
+        "verdict": "incorrect"
+    },
+    "no_r0.cpp": {
+        "verdict": "incorrect"
+    },
+    "r0_offbyone.cpp": {
+        "verdict": "incorrect",
+        "except": {
+            "samples": "correct"
+        }
+    },
+    "multi_bug.cpp": {
+        "verdict": "incorrect",
+        "except": {
+            "samples": "correct",
+            "subtask2": "correct",
+            "subtask3": "correct"
+        }
+    },
+    "uniq_tree.cpp": {
+        "verdict": "incorrect",
+        "except": {
+            "samples": "correct",
+            "subtask2": "correct",
+            "subtask3": "correct"
+        }
+    },
+    "scc_source.cpp": {
+        "verdict": "incorrect",
+        "except": {
+            "samples": "correct",
+            "subtask2": "correct",
+            "subtask3": "correct"
+        }
+    },
+    "correct_random.cpp": {
+        "verdict": "correct"
+    }
+}

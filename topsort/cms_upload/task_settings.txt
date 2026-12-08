@@ -1,0 +1,34 @@
+CMS admin panel settings for task "topsort"
+=====================================================
+Task
+  Name (short name, used in URLs)  : topsort
+  Title                            : Cyclic Topsort
+  Submission format                : topsort.%l        (contestants submit topsort.cpp)
+  Score mode                       : Use the sum over subtasks of the best result for that subtask across submissions (IOI style, "max_subtask")
+  Score precision                  : 0
+  Feedback level                   : Restricted   (or Full if you want contestants to see per-test details)
+  Tokens                           : Token mode = Disabled   (no tokens: all tests are public, IOI style full feedback)
+  Max submissions / interval       : optional (e.g. 50 submissions, 1 minute between submissions)
+Statements
+  Language code "en"  -> statement.pdf
+  Language code "fa"  -> statement-fa.pdf          (set "Primary statements" to: ["en", "fa"] or ["fa"])
+Attachments
+  topsort.zip  (and/or the loose files in attachments/)
+Dataset
+  Time limit                       : 1.5 (seconds)
+  Memory limit                     : 256   (the panel field is in MiB; CMS <=1.4 that stores bytes: 268435456)
+  Task type                        : Batch
+    Compilation                    : Compilation with grader  ("Submissions are compiled with a grader")
+    I/O (input / output file name) : leave BOTH EMPTY  -> stdin / stdout
+    Output evaluation              : Outputs compared with white diff ("Outputs are compared using the default comparator" / white-diff)
+                                     -> NO checker is needed: the answer is a unique integer.
+  Managers (upload both)           : grader.cpp , topsort.h     (from managers/)
+  Score type                       : GroupMin
+  Score type parameters            : [[0, "^00-[0-9]+$"], [5, "^(00|01)-[0-9]+$"], [8, "^02-[0-9]+$"], [12, "^03-[0-9]+$"], [17, "^(00|01|04)-[0-9]+$"], [20, "^05-[0-9]+$"], [38, "^(00|01|02|03|04|05|06)-[0-9]+$"]]
+Testcases
+  Upload tests.zip with "Add multiple testcases":
+    Input template                 : *.in
+    Output template                : *.out
+  Expected number of testcases     : 93
+  (if the upload is too large: upload tests_parts/tests_part1.zip, part2, part3 one after another, same templates)
+  Make all testcases public        : yes (recommended; then contestants see per-subtask feedback)

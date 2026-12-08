@@ -1,0 +1,12 @@
+{
+    "name": "topsort",
+    "code": "topsort",
+    "title": "Cyclic Topsort",
+    "type": "Batch",
+    "has_grader": true,
+    "java_enabled": false,
+    "python_enabled": false,
+    "time_limit": 1.5,
+    "memory_limit": 256,
+    "description": "Cyclic Topsort"
+}
